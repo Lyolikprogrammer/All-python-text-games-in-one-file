@@ -1,4 +1,10 @@
 # All-python-text-games-in-one-file
+
+![Python](https://shields.io)
+![Platform](https://shields.io)
+![Language](https://shields.io)
+![Updates](https://shields.io)
+
 **RUS ONLY:**
 
 Мой проект который разрабатывался чуть больше 2 года теперь на гитхабе!  
